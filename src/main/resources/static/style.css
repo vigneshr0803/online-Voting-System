@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #121e47;
+}
+
+.title {
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.headline {
+    color: orange;
+    text-align: center;
+}
+
+#mainContainer {
+
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 50px;
+
+}
+
+.formBox {
+
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+
+}
+
+input {
+
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+
+}
+
+button {
+
+    width: 100%;
+    padding: 10px;
+    background: #0084ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+
+}

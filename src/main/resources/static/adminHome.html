@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Admin Voting Dashboard</title>
+    <link rel="stylesheet" href="adminHome.css">
+
+    <script>
+        // protect admin page
+        if (localStorage.getItem("adminLoggedIn") !== "true") {
+            window.location.href = "adminLogin.html";
+        }
+    </script>
+
+</head>
+
+<body>
+
+    <header>
+        <h1 >Voting Result Dashboard</h1>
+        <button onclick="logout()">Logout</button>
+    </header>
+
+
+    <!-- SUMMARY CARDS -->
+    <div class="summary">
+
+        <div class="box">
+            <h2 id="totalVoters">0</h2>
+            <p>Total Registered Voters Box</p>
+        </div>
+
+        <div class="box">
+            <h2 id="totalVotes">0</h2>
+            <p>Total Votes Cast Box</p>
+        </div>
+
+        <div class="box winnerBox">
+            <h2 id="winnerName">-</h2>
+            <p>Winner Box</p>
+        </div>
+
+    </div>
+
+    <!-- MOVE THIS OUTSIDE summary -->
+    <div class="winnerMessage" id="winnerMessage"></div>
+
+
+    <!-- CANDIDATE TABLE -->
+    <div class="tableSection">
+
+        <h2>Candidate Vote Results</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Candidate</th>
+                    <th>Party</th>
+                    <th>Votes</th>
+                </tr>
+            </thead>
+
+            <tbody id="candidateTable">
+                <!-- candidates loaded here -->
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="adminHome.js"></script>
+
+</body>
+
+</html>
